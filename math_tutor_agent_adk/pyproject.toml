@@ -1,0 +1,13 @@
+[project]
+name = "math-tutor-agent-adk"
+version = "0.1.0"
+description = "Math tutor agent using A2A SDK and Google ADK"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "a2a-sdk>=0.2.5",
+    "google-adk>=1.2.1",
+    "python-dotenv",
+    "uvicorn",
+    "httpx",
+]
